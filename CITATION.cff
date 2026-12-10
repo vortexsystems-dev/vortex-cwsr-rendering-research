@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "Emerging Game Rendering Paradigms & Vortex Causal Wavelet-SDF Rendering (Vortex-CWSR)"
+message: "If you reference this research monograph or the Vortex-CWSR architecture, please cite it using these metadata."
+type: software
+authors:
+  - family-names: "Veljkovic"
+    given-names: "Ilija"
+    affiliation: "Vortex Systems"
+keywords:
+  - real-time rendering
+  - game engine architecture
+  - signed distance fields
+  - wavelet compression
+  - path tracing
+  - gaussian splatting
+  - vortex-cwsr
+license: MIT
+date-released: "2026-12-10"
